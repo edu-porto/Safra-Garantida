@@ -1,0 +1,12 @@
+# Python tooling for /backtest. The web app and engine use package.json.
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+include = ["backtest/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]  # line length is owned by `ruff format`
+
+[tool.pytest.ini_options]
+testpaths = ["backtest/tests"]

@@ -1,0 +1,2803 @@
+{
+ "meta": {
+  "source": "NASA POWER daily point API, parameter PRECTOTCORR (bias-corrected precipitation)",
+  "source_url": "https://power.larc.nasa.gov/",
+  "data_through": "2026-12-01",
+  "baseline_first_season": 1991,
+  "baseline_last_season": 2019,
+  "baseline": "1991/92 to 2019/20",
+  "strike_percentile": 20,
+  "exit_percentile": 5,
+  "premium_loading": 0.5,
+  "note": "Historical burn analysis. Premiums are indicative, not quotes."
+ },
+ "locations": [
+  {
+   "id": "passo_fundo",
+   "name": "Passo Fundo",
+   "state": "RS",
+   "lat": -28.2628,
+   "lon": -52.4067,
+   "pool": "rs",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 432.0,
+   "strike_mm": 331.8,
+   "exit_mm": 228.6,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 553.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 404.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 609.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 533.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 611.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 427.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 834.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 363.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 349.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 643.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 305.1,
+     "payout_fraction": 0.258484
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 630.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 510.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 189.3,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 266.1,
+     "payout_fraction": 0.63661
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 492.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 317.0,
+     "payout_fraction": 0.143106
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 341.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 574.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 554.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 216.9,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 432.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 364.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 489.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 625.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 453.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 373.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 393.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 246.2,
+     "payout_fraction": 0.829552
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 397.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 250.2,
+     "payout_fraction": 0.79077
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 224.3,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 399.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 283.0,
+     "payout_fraction": 0.472755
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 277.0,
+     "payout_fraction": 0.530929
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2857,
+    "burn_cost": 0.1903,
+    "payout_std": 0.3399,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 4,
+    "indicative_premium_rate": 0.2855
+   }
+  },
+  {
+   "id": "cruz_alta",
+   "name": "Cruz Alta",
+   "state": "RS",
+   "lat": -28.6386,
+   "lon": -53.6064,
+   "pool": "rs",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 460.4,
+   "strike_mm": 304.3,
+   "exit_mm": 206.9,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 553.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 450.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 649.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 471.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 620.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 460.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 818.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 358.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 308.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 658.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 292.1,
+     "payout_fraction": 0.124872
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 681.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 499.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 157.1,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 297.6,
+     "payout_fraction": 0.068392
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 462.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 285.5,
+     "payout_fraction": 0.192647
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 318.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 710.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 558.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 183.8,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 433.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 380.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 495.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 738.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 488.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 435.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 387.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 241.5,
+     "payout_fraction": 0.644486
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 302.1,
+     "payout_fraction": 0.022181
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 181.5,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 185.2,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 456.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 322.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 371.6,
+     "payout_fraction": 0.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2571,
+    "burn_cost": 0.1444,
+    "payout_std": 0.3271,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 3,
+    "indicative_premium_rate": 0.2165
+   }
+  },
+  {
+   "id": "santo_angelo",
+   "name": "Santo Ângelo",
+   "state": "RS",
+   "lat": -28.2994,
+   "lon": -54.2631,
+   "pool": "rs",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 458.8,
+   "strike_mm": 305.2,
+   "exit_mm": 195.9,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 568.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 458.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 644.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 462.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 632.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 505.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 802.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 359.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 304.7,
+     "payout_fraction": 0.00494
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 669.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 263.4,
+     "payout_fraction": 0.38273
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 702.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 492.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 156.8,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 305.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 449.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 311.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 288.6,
+     "payout_fraction": 0.152214
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 747.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 539.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 165.0,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 361.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 334.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 554.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 759.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 514.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 432.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 389.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 242.3,
+     "payout_fraction": 0.575741
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 291.6,
+     "payout_fraction": 0.124771
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 156.5,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 174.0,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 460.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 315.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 397.0,
+     "payout_fraction": 0.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2571,
+    "burn_cost": 0.1497,
+    "payout_std": 0.3265,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 3,
+    "indicative_premium_rate": 0.2246
+   }
+  },
+  {
+   "id": "sao_luiz_gonzaga",
+   "name": "São Luiz Gonzaga",
+   "state": "RS",
+   "lat": -28.4083,
+   "lon": -54.9614,
+   "pool": "rs",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 461.0,
+   "strike_mm": 286.3,
+   "exit_mm": 202.4,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 558.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 469.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 617.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 429.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 633.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 551.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 800.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 379.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 291.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 692.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 234.9,
+     "payout_fraction": 0.612396
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 655.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 458.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 180.7,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 298.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 557.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 340.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 260.8,
+     "payout_fraction": 0.303695
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 755.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 511.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 159.7,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 311.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 278.9,
+     "payout_fraction": 0.087962
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 653.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 877.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 560.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 457.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 461.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 275.9,
+     "payout_fraction": 0.123719
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 323.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 155.5,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 106.4,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 499.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 291.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 341.4,
+     "payout_fraction": 0.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2286,
+    "burn_cost": 0.1465,
+    "payout_std": 0.3268,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 2,
+    "indicative_premium_rate": 0.2198
+   }
+  },
+  {
+   "id": "santa_rosa",
+   "name": "Santa Rosa",
+   "state": "RS",
+   "lat": -27.8708,
+   "lon": -54.4814,
+   "pool": "rs",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 490.3,
+   "strike_mm": 294.9,
+   "exit_mm": 215.9,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 664.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 443.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 708.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 490.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 645.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 574.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 830.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 362.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 356.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 667.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 285.3,
+     "payout_fraction": 0.121994
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 743.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 528.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 145.8,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 291.4,
+     "payout_fraction": 0.044799
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 517.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 300.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 297.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 646.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 561.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 180.4,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 320.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 325.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 573.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 822.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 522.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 450.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 290.2,
+     "payout_fraction": 0.059985
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 269.2,
+     "payout_fraction": 0.32574
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 303.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 200.5,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 190.2,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 429.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 312.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 351.7,
+     "payout_fraction": 0.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2286,
+    "burn_cost": 0.1301,
+    "payout_std": 0.3178,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 2,
+    "indicative_premium_rate": 0.1951
+   }
+  },
+  {
+   "id": "londrina",
+   "name": "Londrina",
+   "state": "PR",
+   "lat": -23.3045,
+   "lon": -51.1696,
+   "pool": "other",
+   "window": "Dec 1 - Feb 28",
+   "median_mm": 537.8,
+   "strike_mm": 467.0,
+   "exit_mm": 390.9,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 466.8,
+     "payout_fraction": 0.002365
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 544.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 642.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 663.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 494.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 851.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 529.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 588.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 536.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 537.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 550.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 612.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 400.8,
+     "payout_fraction": 0.869417
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 387.9,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 446.3,
+     "payout_fraction": 0.271676
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 682.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 487.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 507.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 745.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 715.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 347.2,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 646.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 467.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 618.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 913.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 508.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 633.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 395.3,
+     "payout_fraction": 0.941671
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 482.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 431.0,
+     "payout_fraction": 0.472675
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 274.0,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 434.3,
+     "payout_fraction": 0.429322
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 304.6,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 405.3,
+     "payout_fraction": 0.8103
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 345.8,
+     "payout_fraction": 1.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.3429,
+    "burn_cost": 0.2514,
+    "payout_std": 0.3989,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 6,
+    "indicative_premium_rate": 0.377
+   }
+  },
+  {
+   "id": "rio_verde",
+   "name": "Rio Verde",
+   "state": "GO",
+   "lat": -17.7923,
+   "lon": -50.9192,
+   "pool": "other",
+   "window": "Nov 1 - Jan 31",
+   "median_mm": 634.8,
+   "strike_mm": 564.3,
+   "exit_mm": 458.8,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 608.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 459.0,
+     "payout_fraction": 0.997726
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 793.1,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 648.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 959.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 860.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 658.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 634.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 599.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 684.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 838.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 714.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 733.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 578.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 568.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 697.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 521.5,
+     "payout_fraction": 0.405533
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 557.6,
+     "payout_fraction": 0.063483
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 673.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 667.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 458.6,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 580.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 437.8,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 598.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 558.0,
+     "payout_fraction": 0.059693
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 592.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 716.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 574.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 685.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 294.8,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 640.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 459.1,
+     "payout_fraction": 0.996778
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 348.1,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 438.2,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 360.9,
+     "payout_fraction": 1.0
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.3143,
+    "burn_cost": 0.2435,
+    "payout_std": 0.417,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 5,
+    "indicative_premium_rate": 0.3653
+   }
+  },
+  {
+   "id": "sorriso",
+   "name": "Sorriso",
+   "state": "MT",
+   "lat": -12.5425,
+   "lon": -55.7211,
+   "pool": "other",
+   "window": "Nov 1 - Jan 31",
+   "median_mm": 789.5,
+   "strike_mm": 575.5,
+   "exit_mm": 463.1,
+   "seasons": [
+    {
+     "season": 1991,
+     "label": "1991/92",
+     "rainfall_mm": 905.7,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1992,
+     "label": "1992/93",
+     "rainfall_mm": 794.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1993,
+     "label": "1993/94",
+     "rainfall_mm": 1041.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1994,
+     "label": "1994/95",
+     "rainfall_mm": 995.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1995,
+     "label": "1995/96",
+     "rainfall_mm": 867.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1996,
+     "label": "1996/97",
+     "rainfall_mm": 793.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1997,
+     "label": "1997/98",
+     "rainfall_mm": 606.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1998,
+     "label": "1998/99",
+     "rainfall_mm": 921.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 1999,
+     "label": "1999/00",
+     "rainfall_mm": 904.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2000,
+     "label": "2000/01",
+     "rainfall_mm": 735.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2001,
+     "label": "2001/02",
+     "rainfall_mm": 767.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2002,
+     "label": "2002/03",
+     "rainfall_mm": 742.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2003,
+     "label": "2003/04",
+     "rainfall_mm": 852.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2004,
+     "label": "2004/05",
+     "rainfall_mm": 835.9,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2005,
+     "label": "2005/06",
+     "rainfall_mm": 789.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2006,
+     "label": "2006/07",
+     "rainfall_mm": 821.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2007,
+     "label": "2007/08",
+     "rainfall_mm": 997.0,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2008,
+     "label": "2008/09",
+     "rainfall_mm": 762.3,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2009,
+     "label": "2009/10",
+     "rainfall_mm": 825.5,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2010,
+     "label": "2010/11",
+     "rainfall_mm": 703.6,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2011,
+     "label": "2011/12",
+     "rainfall_mm": 706.4,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2012,
+     "label": "2012/13",
+     "rainfall_mm": 506.4,
+     "payout_fraction": 0.614481
+    },
+    {
+     "season": 2013,
+     "label": "2013/14",
+     "rainfall_mm": 545.4,
+     "payout_fraction": 0.267568
+    },
+    {
+     "season": 2014,
+     "label": "2014/15",
+     "rainfall_mm": 443.1,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2015,
+     "label": "2015/16",
+     "rainfall_mm": 439.2,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2016,
+     "label": "2016/17",
+     "rainfall_mm": 583.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2017,
+     "label": "2017/18",
+     "rainfall_mm": 862.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2018,
+     "label": "2018/19",
+     "rainfall_mm": 563.9,
+     "payout_fraction": 0.103007
+    },
+    {
+     "season": 2019,
+     "label": "2019/20",
+     "rainfall_mm": 493.0,
+     "payout_fraction": 0.733677
+    },
+    {
+     "season": 2020,
+     "label": "2020/21",
+     "rainfall_mm": 324.3,
+     "payout_fraction": 1.0
+    },
+    {
+     "season": 2021,
+     "label": "2021/22",
+     "rainfall_mm": 797.2,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2022,
+     "label": "2022/23",
+     "rainfall_mm": 687.8,
+     "payout_fraction": 0.0
+    },
+    {
+     "season": 2023,
+     "label": "2023/24",
+     "rainfall_mm": 567.8,
+     "payout_fraction": 0.068315
+    },
+    {
+     "season": 2024,
+     "label": "2024/25",
+     "rainfall_mm": 511.1,
+     "payout_fraction": 0.572674
+    },
+    {
+     "season": 2025,
+     "label": "2025/26",
+     "rainfall_mm": 515.4,
+     "payout_fraction": 0.534424
+    }
+   ],
+   "stats": {
+    "n_seasons": 35,
+    "trigger_frequency": 0.2857,
+    "burn_cost": 0.1684,
+    "payout_std": 0.3218,
+    "worst_payout": 1.0,
+    "recent_seasons": 6,
+    "recent_triggers": 4,
+    "indicative_premium_rate": 0.2526
+   }
+  }
+ ],
+ "pools": [
+  {
+   "name": "Rio Grande do Sul only",
+   "members": [
+    "passo_fundo",
+    "cruz_alta",
+    "santo_angelo",
+    "sao_luiz_gonzaga",
+    "santa_rosa"
+   ],
+   "burn_cost": 0.1522,
+   "payout_std": 0.3164,
+   "avg_single_location_std": 0.3276,
+   "volatility_reduction": 0.0342,
+   "worst_season": "2004/05",
+   "worst_payout": 1.0,
+   "avg_pairwise_correlation": 0.917,
+   "by_season": [
+    {
+     "label": "1991/92",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1992/93",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1993/94",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1994/95",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1995/96",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1996/97",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1997/98",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1998/99",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1999/00",
+     "payout_fraction": 0.001
+    },
+    {
+     "label": "2000/01",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2001/02",
+     "payout_fraction": 0.3001
+    },
+    {
+     "label": "2002/03",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2003/04",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2004/05",
+     "payout_fraction": 1.0
+    },
+    {
+     "label": "2005/06",
+     "payout_fraction": 0.15
+    },
+    {
+     "label": "2006/07",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2007/08",
+     "payout_fraction": 0.0672
+    },
+    {
+     "label": "2008/09",
+     "payout_fraction": 0.0912
+    },
+    {
+     "label": "2009/10",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2010/11",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2011/12",
+     "payout_fraction": 1.0
+    },
+    {
+     "label": "2012/13",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2013/14",
+     "payout_fraction": 0.0176
+    },
+    {
+     "label": "2014/15",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2015/16",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2016/17",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2017/18",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2018/19",
+     "payout_fraction": 0.012
+    },
+    {
+     "label": "2019/20",
+     "payout_fraction": 0.4998
+    },
+    {
+     "label": "2020/21",
+     "payout_fraction": 0.0294
+    },
+    {
+     "label": "2021/22",
+     "payout_fraction": 0.9582
+    },
+    {
+     "label": "2022/23",
+     "payout_fraction": 1.0
+    },
+    {
+     "label": "2023/24",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2024/25",
+     "payout_fraction": 0.0946
+    },
+    {
+     "label": "2025/26",
+     "payout_fraction": 0.1062
+    }
+   ]
+  },
+  {
+   "name": "Multi-region (RS + PR + GO + MT)",
+   "members": [
+    "passo_fundo",
+    "cruz_alta",
+    "santo_angelo",
+    "sao_luiz_gonzaga",
+    "santa_rosa",
+    "londrina",
+    "rio_verde",
+    "sorriso"
+   ],
+   "burn_cost": 0.178,
+   "payout_std": 0.2495,
+   "avg_single_location_std": 0.347,
+   "volatility_reduction": 0.281,
+   "worst_season": "2011/12",
+   "worst_payout": 0.875,
+   "avg_pairwise_correlation": 0.46,
+   "by_season": [
+    {
+     "label": "1991/92",
+     "payout_fraction": 0.0003
+    },
+    {
+     "label": "1992/93",
+     "payout_fraction": 0.1247
+    },
+    {
+     "label": "1993/94",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1994/95",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1995/96",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1996/97",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1997/98",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1998/99",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "1999/00",
+     "payout_fraction": 0.0006
+    },
+    {
+     "label": "2000/01",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2001/02",
+     "payout_fraction": 0.1876
+    },
+    {
+     "label": "2002/03",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2003/04",
+     "payout_fraction": 0.1087
+    },
+    {
+     "label": "2004/05",
+     "payout_fraction": 0.75
+    },
+    {
+     "label": "2005/06",
+     "payout_fraction": 0.1277
+    },
+    {
+     "label": "2006/07",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2007/08",
+     "payout_fraction": 0.0927
+    },
+    {
+     "label": "2008/09",
+     "payout_fraction": 0.0649
+    },
+    {
+     "label": "2009/10",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2010/11",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2011/12",
+     "payout_fraction": 0.875
+    },
+    {
+     "label": "2012/13",
+     "payout_fraction": 0.0768
+    },
+    {
+     "label": "2013/14",
+     "payout_fraction": 0.1694
+    },
+    {
+     "label": "2014/15",
+     "payout_fraction": 0.125
+    },
+    {
+     "label": "2015/16",
+     "payout_fraction": 0.1325
+    },
+    {
+     "label": "2016/17",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2017/18",
+     "payout_fraction": 0.0
+    },
+    {
+     "label": "2018/19",
+     "payout_fraction": 0.1381
+    },
+    {
+     "label": "2019/20",
+     "payout_fraction": 0.4041
+    },
+    {
+     "label": "2020/21",
+     "payout_fraction": 0.3275
+    },
+    {
+     "label": "2021/22",
+     "payout_fraction": 0.7238
+    },
+    {
+     "label": "2022/23",
+     "payout_fraction": 0.8033
+    },
+    {
+     "label": "2023/24",
+     "payout_fraction": 0.2585
+    },
+    {
+     "label": "2024/25",
+     "payout_fraction": 0.357
+    },
+    {
+     "label": "2025/26",
+     "payout_fraction": 0.3832
+    }
+   ]
+  }
+ ],
+ "key_seasons": [
+  {
+   "label": "2019/20",
+   "triggered": [
+    "Passo Fundo",
+    "Cruz Alta",
+    "Santo Ângelo",
+    "São Luiz Gonzaga",
+    "Santa Rosa"
+   ],
+   "rs_pool_payout": 0.4998
+  },
+  {
+   "label": "2021/22",
+   "triggered": [
+    "Passo Fundo",
+    "Cruz Alta",
+    "Santo Ângelo",
+    "São Luiz Gonzaga",
+    "Santa Rosa"
+   ],
+   "rs_pool_payout": 0.9582
+  },
+  {
+   "label": "2022/23",
+   "triggered": [
+    "Passo Fundo",
+    "Cruz Alta",
+    "Santo Ângelo",
+    "São Luiz Gonzaga",
+    "Santa Rosa"
+   ],
+   "rs_pool_payout": 1.0
+  }
+ ],
+ "replay": {
+  "location": "Passo Fundo",
+  "state": "RS",
+  "season": "2021/22",
+  "window": "Dec 1 - Feb 28",
+  "strike_mm": 331.8,
+  "exit_mm": 228.6,
+  "total_mm": 250.2,
+  "payout_fraction": 0.7905,
+  "confirmation_percentile": 90,
+  "drought_confirmed_on": "2022-02-09",
+  "window_end": "2022-02-28",
+  "settlement_days": 7,
+  "payout_on": "2022-03-07",
+  "daily": [
+   {
+    "date": "2021-12-01",
+    "rain_mm": 0.3,
+    "cumulative_mm": 0.3,
+    "median_cumulative_mm": 0.2
+   },
+   {
+    "date": "2021-12-02",
+    "rain_mm": 0.7,
+    "cumulative_mm": 1.0,
+    "median_cumulative_mm": 2.3
+   },
+   {
+    "date": "2021-12-03",
+    "rain_mm": 0.1,
+    "cumulative_mm": 1.1,
+    "median_cumulative_mm": 6.1
+   },
+   {
+    "date": "2021-12-04",
+    "rain_mm": 0.1,
+    "cumulative_mm": 1.2,
+    "median_cumulative_mm": 12.2
+   },
+   {
+    "date": "2021-12-05",
+    "rain_mm": 0.7,
+    "cumulative_mm": 1.9,
+    "median_cumulative_mm": 20.8
+   },
+   {
+    "date": "2021-12-06",
+    "rain_mm": 1.3,
+    "cumulative_mm": 3.2,
+    "median_cumulative_mm": 25.2
+   },
+   {
+    "date": "2021-12-07",
+    "rain_mm": 0.1,
+    "cumulative_mm": 3.3,
+    "median_cumulative_mm": 25.2
+   },
+   {
+    "date": "2021-12-08",
+    "rain_mm": 0.0,
+    "cumulative_mm": 3.3,
+    "median_cumulative_mm": 25.2
+   },
+   {
+    "date": "2021-12-09",
+    "rain_mm": 0.0,
+    "cumulative_mm": 3.3,
+    "median_cumulative_mm": 30.3
+   },
+   {
+    "date": "2021-12-10",
+    "rain_mm": 0.1,
+    "cumulative_mm": 3.4,
+    "median_cumulative_mm": 43.7
+   },
+   {
+    "date": "2021-12-11",
+    "rain_mm": 0.5,
+    "cumulative_mm": 3.9,
+    "median_cumulative_mm": 43.8
+   },
+   {
+    "date": "2021-12-12",
+    "rain_mm": 0.2,
+    "cumulative_mm": 4.1,
+    "median_cumulative_mm": 48.4
+   },
+   {
+    "date": "2021-12-13",
+    "rain_mm": 1.4,
+    "cumulative_mm": 5.5,
+    "median_cumulative_mm": 52.8
+   },
+   {
+    "date": "2021-12-14",
+    "rain_mm": 10.9,
+    "cumulative_mm": 16.4,
+    "median_cumulative_mm": 53.6
+   },
+   {
+    "date": "2021-12-15",
+    "rain_mm": 0.7,
+    "cumulative_mm": 17.1,
+    "median_cumulative_mm": 54.6
+   },
+   {
+    "date": "2021-12-16",
+    "rain_mm": 0.1,
+    "cumulative_mm": 17.2,
+    "median_cumulative_mm": 54.6
+   },
+   {
+    "date": "2021-12-17",
+    "rain_mm": 0.2,
+    "cumulative_mm": 17.4,
+    "median_cumulative_mm": 56.2
+   },
+   {
+    "date": "2021-12-18",
+    "rain_mm": 0.9,
+    "cumulative_mm": 18.3,
+    "median_cumulative_mm": 66.5
+   },
+   {
+    "date": "2021-12-19",
+    "rain_mm": 1.4,
+    "cumulative_mm": 19.7,
+    "median_cumulative_mm": 66.6
+   },
+   {
+    "date": "2021-12-20",
+    "rain_mm": 2.8,
+    "cumulative_mm": 22.6,
+    "median_cumulative_mm": 77.6
+   },
+   {
+    "date": "2021-12-21",
+    "rain_mm": 5.3,
+    "cumulative_mm": 27.8,
+    "median_cumulative_mm": 80.1
+   },
+   {
+    "date": "2021-12-22",
+    "rain_mm": 3.4,
+    "cumulative_mm": 31.2,
+    "median_cumulative_mm": 81.4
+   },
+   {
+    "date": "2021-12-23",
+    "rain_mm": 0.1,
+    "cumulative_mm": 31.3,
+    "median_cumulative_mm": 88.8
+   },
+   {
+    "date": "2021-12-24",
+    "rain_mm": 0.0,
+    "cumulative_mm": 31.3,
+    "median_cumulative_mm": 95.3
+   },
+   {
+    "date": "2021-12-25",
+    "rain_mm": 0.2,
+    "cumulative_mm": 31.6,
+    "median_cumulative_mm": 110.0
+   },
+   {
+    "date": "2021-12-26",
+    "rain_mm": 2.1,
+    "cumulative_mm": 33.7,
+    "median_cumulative_mm": 115.7
+   },
+   {
+    "date": "2021-12-27",
+    "rain_mm": 0.3,
+    "cumulative_mm": 34.0,
+    "median_cumulative_mm": 123.4
+   },
+   {
+    "date": "2021-12-28",
+    "rain_mm": 0.3,
+    "cumulative_mm": 34.3,
+    "median_cumulative_mm": 125.2
+   },
+   {
+    "date": "2021-12-29",
+    "rain_mm": 0.0,
+    "cumulative_mm": 34.3,
+    "median_cumulative_mm": 128.2
+   },
+   {
+    "date": "2021-12-30",
+    "rain_mm": 3.4,
+    "cumulative_mm": 37.6,
+    "median_cumulative_mm": 135.0
+   },
+   {
+    "date": "2021-12-31",
+    "rain_mm": 0.3,
+    "cumulative_mm": 38.0,
+    "median_cumulative_mm": 135.8
+   },
+   {
+    "date": "2022-01-01",
+    "rain_mm": 0.0,
+    "cumulative_mm": 38.0,
+    "median_cumulative_mm": 136.3
+   },
+   {
+    "date": "2022-01-02",
+    "rain_mm": 2.4,
+    "cumulative_mm": 40.4,
+    "median_cumulative_mm": 137.9
+   },
+   {
+    "date": "2022-01-03",
+    "rain_mm": 8.1,
+    "cumulative_mm": 48.5,
+    "median_cumulative_mm": 156.7
+   },
+   {
+    "date": "2022-01-04",
+    "rain_mm": 11.5,
+    "cumulative_mm": 60.0,
+    "median_cumulative_mm": 163.1
+   },
+   {
+    "date": "2022-01-05",
+    "rain_mm": 9.0,
+    "cumulative_mm": 69.0,
+    "median_cumulative_mm": 163.5
+   },
+   {
+    "date": "2022-01-06",
+    "rain_mm": 0.7,
+    "cumulative_mm": 69.7,
+    "median_cumulative_mm": 163.5
+   },
+   {
+    "date": "2022-01-07",
+    "rain_mm": 0.0,
+    "cumulative_mm": 69.8,
+    "median_cumulative_mm": 163.5
+   },
+   {
+    "date": "2022-01-08",
+    "rain_mm": 0.7,
+    "cumulative_mm": 70.4,
+    "median_cumulative_mm": 166.3
+   },
+   {
+    "date": "2022-01-09",
+    "rain_mm": 0.1,
+    "cumulative_mm": 70.5,
+    "median_cumulative_mm": 167.0
+   },
+   {
+    "date": "2022-01-10",
+    "rain_mm": 0.0,
+    "cumulative_mm": 70.5,
+    "median_cumulative_mm": 186.3
+   },
+   {
+    "date": "2022-01-11",
+    "rain_mm": 0.0,
+    "cumulative_mm": 70.5,
+    "median_cumulative_mm": 193.7
+   },
+   {
+    "date": "2022-01-12",
+    "rain_mm": 0.0,
+    "cumulative_mm": 70.5,
+    "median_cumulative_mm": 203.7
+   },
+   {
+    "date": "2022-01-13",
+    "rain_mm": 1.1,
+    "cumulative_mm": 71.6,
+    "median_cumulative_mm": 204.5
+   },
+   {
+    "date": "2022-01-14",
+    "rain_mm": 1.6,
+    "cumulative_mm": 73.2,
+    "median_cumulative_mm": 209.1
+   },
+   {
+    "date": "2022-01-15",
+    "rain_mm": 4.7,
+    "cumulative_mm": 78.0,
+    "median_cumulative_mm": 213.8
+   },
+   {
+    "date": "2022-01-16",
+    "rain_mm": 3.7,
+    "cumulative_mm": 81.6,
+    "median_cumulative_mm": 233.7
+   },
+   {
+    "date": "2022-01-17",
+    "rain_mm": 4.0,
+    "cumulative_mm": 85.6,
+    "median_cumulative_mm": 246.2
+   },
+   {
+    "date": "2022-01-18",
+    "rain_mm": 3.9,
+    "cumulative_mm": 89.4,
+    "median_cumulative_mm": 251.1
+   },
+   {
+    "date": "2022-01-19",
+    "rain_mm": 0.7,
+    "cumulative_mm": 90.1,
+    "median_cumulative_mm": 252.0
+   },
+   {
+    "date": "2022-01-20",
+    "rain_mm": 2.5,
+    "cumulative_mm": 92.6,
+    "median_cumulative_mm": 256.4
+   },
+   {
+    "date": "2022-01-21",
+    "rain_mm": 1.3,
+    "cumulative_mm": 93.9,
+    "median_cumulative_mm": 257.4
+   },
+   {
+    "date": "2022-01-22",
+    "rain_mm": 0.6,
+    "cumulative_mm": 94.5,
+    "median_cumulative_mm": 258.8
+   },
+   {
+    "date": "2022-01-23",
+    "rain_mm": 5.5,
+    "cumulative_mm": 99.9,
+    "median_cumulative_mm": 263.3
+   },
+   {
+    "date": "2022-01-24",
+    "rain_mm": 8.5,
+    "cumulative_mm": 108.5,
+    "median_cumulative_mm": 265.4
+   },
+   {
+    "date": "2022-01-25",
+    "rain_mm": 10.0,
+    "cumulative_mm": 118.5,
+    "median_cumulative_mm": 267.5
+   },
+   {
+    "date": "2022-01-26",
+    "rain_mm": 1.9,
+    "cumulative_mm": 120.5,
+    "median_cumulative_mm": 284.0
+   },
+   {
+    "date": "2022-01-27",
+    "rain_mm": 21.7,
+    "cumulative_mm": 142.2,
+    "median_cumulative_mm": 284.0
+   },
+   {
+    "date": "2022-01-28",
+    "rain_mm": 1.0,
+    "cumulative_mm": 143.2,
+    "median_cumulative_mm": 303.1
+   },
+   {
+    "date": "2022-01-29",
+    "rain_mm": 0.3,
+    "cumulative_mm": 143.5,
+    "median_cumulative_mm": 306.9
+   },
+   {
+    "date": "2022-01-30",
+    "rain_mm": 1.2,
+    "cumulative_mm": 144.7,
+    "median_cumulative_mm": 306.9
+   },
+   {
+    "date": "2022-01-31",
+    "rain_mm": 0.5,
+    "cumulative_mm": 145.2,
+    "median_cumulative_mm": 306.9
+   },
+   {
+    "date": "2022-02-01",
+    "rain_mm": 0.1,
+    "cumulative_mm": 145.3,
+    "median_cumulative_mm": 306.9
+   },
+   {
+    "date": "2022-02-02",
+    "rain_mm": 0.0,
+    "cumulative_mm": 145.3,
+    "median_cumulative_mm": 308.5
+   },
+   {
+    "date": "2022-02-03",
+    "rain_mm": 0.8,
+    "cumulative_mm": 146.1,
+    "median_cumulative_mm": 308.5
+   },
+   {
+    "date": "2022-02-04",
+    "rain_mm": 31.1,
+    "cumulative_mm": 177.2,
+    "median_cumulative_mm": 309.0
+   },
+   {
+    "date": "2022-02-05",
+    "rain_mm": 3.7,
+    "cumulative_mm": 180.8,
+    "median_cumulative_mm": 325.4
+   },
+   {
+    "date": "2022-02-06",
+    "rain_mm": 0.0,
+    "cumulative_mm": 180.9,
+    "median_cumulative_mm": 329.8
+   },
+   {
+    "date": "2022-02-07",
+    "rain_mm": 0.0,
+    "cumulative_mm": 180.9,
+    "median_cumulative_mm": 330.0
+   },
+   {
+    "date": "2022-02-08",
+    "rain_mm": 0.0,
+    "cumulative_mm": 180.9,
+    "median_cumulative_mm": 330.0
+   },
+   {
+    "date": "2022-02-09",
+    "rain_mm": 0.0,
+    "cumulative_mm": 180.9,
+    "median_cumulative_mm": 330.0
+   },
+   {
+    "date": "2022-02-10",
+    "rain_mm": 0.2,
+    "cumulative_mm": 181.1,
+    "median_cumulative_mm": 332.0
+   },
+   {
+    "date": "2022-02-11",
+    "rain_mm": 3.3,
+    "cumulative_mm": 184.3,
+    "median_cumulative_mm": 336.8
+   },
+   {
+    "date": "2022-02-12",
+    "rain_mm": 8.0,
+    "cumulative_mm": 192.3,
+    "median_cumulative_mm": 352.2
+   },
+   {
+    "date": "2022-02-13",
+    "rain_mm": 5.5,
+    "cumulative_mm": 197.8,
+    "median_cumulative_mm": 361.0
+   },
+   {
+    "date": "2022-02-14",
+    "rain_mm": 0.0,
+    "cumulative_mm": 197.8,
+    "median_cumulative_mm": 365.4
+   },
+   {
+    "date": "2022-02-15",
+    "rain_mm": 0.0,
+    "cumulative_mm": 197.8,
+    "median_cumulative_mm": 367.1
+   },
+   {
+    "date": "2022-02-16",
+    "rain_mm": 0.0,
+    "cumulative_mm": 197.9,
+    "median_cumulative_mm": 378.1
+   },
+   {
+    "date": "2022-02-17",
+    "rain_mm": 0.3,
+    "cumulative_mm": 198.2,
+    "median_cumulative_mm": 387.8
+   },
+   {
+    "date": "2022-02-18",
+    "rain_mm": 0.2,
+    "cumulative_mm": 198.4,
+    "median_cumulative_mm": 389.6
+   },
+   {
+    "date": "2022-02-19",
+    "rain_mm": 0.0,
+    "cumulative_mm": 198.4,
+    "median_cumulative_mm": 392.5
+   },
+   {
+    "date": "2022-02-20",
+    "rain_mm": 4.5,
+    "cumulative_mm": 202.9,
+    "median_cumulative_mm": 395.6
+   },
+   {
+    "date": "2022-02-21",
+    "rain_mm": 10.6,
+    "cumulative_mm": 213.5,
+    "median_cumulative_mm": 402.9
+   },
+   {
+    "date": "2022-02-22",
+    "rain_mm": 3.2,
+    "cumulative_mm": 216.7,
+    "median_cumulative_mm": 403.2
+   },
+   {
+    "date": "2022-02-23",
+    "rain_mm": 0.2,
+    "cumulative_mm": 216.9,
+    "median_cumulative_mm": 413.2
+   },
+   {
+    "date": "2022-02-24",
+    "rain_mm": 1.7,
+    "cumulative_mm": 218.6,
+    "median_cumulative_mm": 421.7
+   },
+   {
+    "date": "2022-02-25",
+    "rain_mm": 21.2,
+    "cumulative_mm": 239.9,
+    "median_cumulative_mm": 431.9
+   },
+   {
+    "date": "2022-02-26",
+    "rain_mm": 1.6,
+    "cumulative_mm": 241.5,
+    "median_cumulative_mm": 431.9
+   },
+   {
+    "date": "2022-02-27",
+    "rain_mm": 0.7,
+    "cumulative_mm": 242.2,
+    "median_cumulative_mm": 431.9
+   },
+   {
+    "date": "2022-02-28",
+    "rain_mm": 8.0,
+    "cumulative_mm": 250.2,
+    "median_cumulative_mm": 432.0
+   }
+  ]
+ }
+}

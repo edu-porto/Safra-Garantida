@@ -1,0 +1,9 @@
+{
+  "name": "@safra/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure pricing, trigger and pool logic. No UI, no I/O.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
